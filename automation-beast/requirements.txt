@@ -1,0 +1,5 @@
+flask
+requests
+moviepy==1.0.3
+gunicorn
+proglog

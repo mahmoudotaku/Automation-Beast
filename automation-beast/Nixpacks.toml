@@ -1,5 +1,5 @@
 [phases.setup]
-nixPkgs = ["...", "ffmpeg", "imagemagick"]
+nixPkgs = ["...", "ffmpeg-full", "dejavu_fonts"]
 
 [phases.build]
 cmds = ["pip install -r requirements.txt"]
